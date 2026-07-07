@@ -1,6 +1,12 @@
-git init
-git add .
-git status
+git --version     / to check version of git installed via terminal 
+git init              / start tracking changes via git in your W.D
+git add .             / add files from working directory to staging area
+git status            / to track status and changes
+git log              / to track commit 
 git commit -m "Your message here" #to create backup
-git push 
+git push             
 git pull
+git branch    / to check working branch
+git branch -M main     / change name of current branch to "main"
+git remote add origin https://github.com/a2jxpy/gITPRACTICE.git
+git push -u origin main    / to creatr online backup on Github
